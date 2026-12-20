@@ -1,0 +1,10 @@
+schema_version = "1.0.0"
+id = "humanoidio"
+version = "0.1.0"
+maintainer = "ousttrue"
+name = "HumaniodIO"
+tagline = "Import/Export humaonid models"
+type = "add-on"
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Import-Export"]

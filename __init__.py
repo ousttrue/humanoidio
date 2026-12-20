@@ -4,13 +4,6 @@ __all__ = [
 ]
 from .humanoidio import register, unregister
 
-bl_info = {
-    "name": "humanoidio",
-    "blender": (4, 1, 0),
-    "category": "Import-Export",
-    "support": "COMMUNITY",
-}
-
 if "humanoidio" in locals():
     import importlib
     import sys

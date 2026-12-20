@@ -1,10 +1,3 @@
-# This is dummy for development. Main is `../__init__.py`
-bl_info = {
-    "name": "humanoidio",
-    "blender": (4, 1, 0),
-    "category": "Import-Export",
-}
-
 import bpy
 from .ops.importer import Importer, menu as import_menu
 from .ops.exporter_yup import ExportYUP, menu_func as export_yup_menu
